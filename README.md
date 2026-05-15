@@ -45,3 +45,6 @@ This repository is currently an early-stage scaffold for a biomedical image clas
 ├── requirements.txt
 ├── README.md
 └── LICENSE
+
+
+*AI Citation: OpenAI ChatGPT 5.4 and Claude Sonnet 4.6 were used in this project
